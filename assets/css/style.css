@@ -1,0 +1,35 @@
+@font-face {
+    font-family: "Cinzel regular",sans-serif ;
+    src: url(../fonts/Cinzel/static/Cinzel-Regular.ttf);
+}
+
+body{
+    font-family: "Cinzel regular";
+    background-color: #0D0F14;
+    padding: 0;
+}
+
+.list-header{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    color: white;
+
+}
+
+.banner{
+    background-image: url(../img/banner.jpg);
+    background-size: cover;
+    background-position:center;
+    height: 30vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.img-logo{
+
+}
+
