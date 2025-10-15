@@ -1,35 +1,68 @@
 @font-face {
-    font-family: "Cinzel regular",sans-serif ;
+    font-family: "Cinzel regular";
     src: url(../fonts/Cinzel/static/Cinzel-Regular.ttf);
 }
 
 body{
-    font-family: "Cinzel regular";
+    font-family: "Cinzel regular", sans-serif;
     background-color: #0D0F14;
     padding: 0;
 }
 
 .list-header{
-    list-style-type: none;
+    list-style: none;
     display: flex;
     justify-content: center;
     gap: 100px;
     color: white;
-
 }
 
+.list-header li a{
+    color: #C0C0C3;
+    text-decoration: none; 
+
+    
+}
 .banner{
     background-image: url(../img/banner.jpg);
     background-size: cover;
     background-position:center;
-    height: 30vh;
+    height: 40vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+ 
 }
 
 .img-logo{
-
+   filter: brightness(0.7);
+}
+.description{
+    color: white;
+    text-align: center;
+}
+.description p{
+    color: #808389;
 }
 
+.description h1{
+    color: #D6D6D9;
+}
+ .description h2{
+    color: #9E8B6F;
+ }
+
+ .en-savoir{
+    background-color: #BA9857;
+    color: black;
+    padding: 8px 30px;
+    border-radius: 6px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.list-header li a:hover{
+    color: #DECCB3;
+    border-bottom: 1px solid #BA9857;
+}
